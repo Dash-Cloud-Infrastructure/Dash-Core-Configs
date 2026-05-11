@@ -1,2 +1,24 @@
 # Dash-Core-Configs
-Optimized configuration files for WHM/cPanel, VPNs, and Web Servers.
+# --- Dash Cloud Infrastructure Standard Ignore ---
+
+# Sensitive Credentials (NEVER upload these)
+*.pem
+*.key
+*.pub
+id_rsa
+.env
+
+# cPanel/WHM Temporary files
+.cpanel/
+.sqmail/
+access_log
+error_log
+
+# OS Metadata
+.DS_Store
+Thumbs.db
+
+# Backup files
+*.bak
+*.swp
+*.tmp
